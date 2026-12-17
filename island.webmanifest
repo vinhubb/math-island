@@ -1,0 +1,24 @@
+{
+  "name": "数学探险岛",
+  "short_name": "数学探险岛",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2eabd7",
+  "theme_color": "#2eabd7",
+  "icons": [
+    {
+      "src": "compass-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "compass-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
+  ]
+}
