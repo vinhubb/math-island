@@ -383,16 +383,24 @@ progress::-webkit-progress-value{background:#10b7ab;border-radius:24px}
  .dots i{height:12px;width:12px}.dots button.current i{width:24px}
 }
 
-#landscape.world1{background-image:url(./map.webp)}
-#landscape.world2{background-image:url(./map2.webp)}
-#landscape.world3{background-image:url(./map3.webp)}
-#landscape.world4{background-image:url(./map4.webp)}
-#landscape.world5{background-image:url(./map5.webp)}
-#landscape.world6{background-image:url(./map6.webp)}.pet{background-image:url(./pets.webp)}.art{background-image:url(./icons.webp)}</style>
+
+#landscape{background-image:url(data:image/webp;base64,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)}
+#landscape.world2{filter:hue-rotate(-16deg)}#landscape.world3{filter:hue-rotate(27deg)}#landscape.world4{filter:hue-rotate(-45deg)}
+#landscape.world5{filter:saturate(.53) brightness(1.09)}#landscape.world6{filter:hue-rotate(162deg)}
+html.full-map #landscape{filter:none;background-image:var(--map)}
+.pet:not(.empty):before,.art:before{content:attr(data-symbol);display:block;font-size:.82em;line-height:1.2;text-align:center;color:#ffba25;-webkit-text-stroke-width:0;text-shadow:none;letter-spacing:0}
+html.full-icons .art:before,html.full-pets .pet:before{display:none}
+html.full-icons .art{background-image:var(--icons)}html.full-pets .pet{background-image:var(--pets)}
+.connect{height:100vh;height:100dvh;display:grid;place-content:center;gap:14px;justify-items:center;color:#fff;font-weight:800;text-shadow:0 2px 5px #175476;background:#0560976e}
+.connect h1{font-size:2rem}.connect a{font-size:.95rem;background:#15456fcc;color:white;text-shadow:none;padding:10px 18px;border-radius:20px}
+.offlineBox{background:#e3f7f8;color:#15536b;border-radius:18px;padding:13px 15px;margin:0 0 12px}
+.offlineBox b{display:flex;align-items:center;gap:6px;font-size:1rem}.offlineBox p{font-size:.86rem;line-height:1.55;margin:4px 0 0}
+.offlineBox button{margin-top:9px;font-size:.87rem}.offlineBox.good{background:#d9f6e7;color:#156245}
+</style>
 <link rel="manifest" href="island.webmanifest"><link rel="apple-touch-icon" href="compass-192.png"><link rel="icon" href="compass-192.png"><meta name="apple-mobile-web-app-capable" content="yes"></head>
 <body>
 <div id="landscape" aria-hidden="true"></div>
-<main id="app"></main>
+<main id="app"><div class="connect"><h1>数学探险岛</h1><p>正在准备题目…</p><a href="./">加载中断？点这里重试</a></div></main>
 <div id="screens"></div>
 <div id="toast" role="status"></div>
 <button id="warning" hidden data-do="storage"></button>
@@ -1681,7 +1689,8 @@ const glyphs={
 const icon=(n,s=22)=>'<svg width="'+s+'" height="'+s+'" viewBox="0 0 24 24" aria-hidden="true" fill="'+(n==='play'?'currentColor':'none')+'" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"><path d="'+glyphs[n]+'"/></svg>';
 function sprite(i,cls='art'){
   const cols=cls==='pet'?3:4;
-  return '<i class="'+cls+'" aria-hidden="true" style="background-position:'+((i%cols)*100/(cols-1))+'% '+(i>=cols?100:0)+'%"></i>'
+  const symbol=(cls==='pet'?['🦊','🐰','🐼','🐧','🐲','🦄']:['⭐','🪙','📕','🎒','🗺️','🎁','🏆','🧭'])[i];
+  return '<i class="'+cls+'" data-symbol="'+symbol+'" aria-hidden="true" style="background-position:'+((i%cols)*100/(cols-1))+'% '+(i>=cols?100:0)+'%"></i>'
 }
 const pet=(i=p.pet)=>sprite(i,'pet');
 function button(action,label,cls='',arg='',title='',disabled=false){
@@ -1862,7 +1871,7 @@ function achievements(){
 function storage(){
   save();
   const html='<div class="tip">'+(saveError||'每次答题自动保存到当前浏览器。换设备、换浏览器或清理数据前，请导出备份。在新设备上打开同一网址，选择「导入备份」就能接着玩。')+'</div><div class="slotList">'+db.slots.map((s,i)=>button('slot',(s?pet(s.pet):icon('person',30))+'<span><b>'+(s?esc(s.name):'新建探险家')+'</b><small>'+(s?gradeLabel(s.grade,s.term)+' · '+starSum(s)+' 颗星 · '+Object.keys(s.miss).length+' 道错题':'空存档位 '+(i+1))+'</small></span><strong>'+(i===db.index?'改名':s?'切换':'新建')+'</strong>',i===db.index?'entry activeSlot':'entry',i)).join('')+'</div><div class="actions">'+button('export','导出全部存档','main')+button('import','导入备份','light')+'</div><div class="actions">'+button('how',icon('help',18)+' 游戏说明','link')+button('sound',icon(db.sound?'audio':'mute',18)+(db.sound?' 音效开':' 音效关'),'link')+'</div>';
-  modal('本地存档',html,'',null,'storage')
+  $('toast').classList.remove('show');modal('本地存档','<section id="offlinePanel" aria-live="polite">'+offlineCard()+'</section>'+html,'',null,'storage')
 }
 function how(){
   modal('探险指南','<div class="guide"><h3>选择小岛</h3><p>点击年级切换上下册。点圆点选关，再点「开始冒险」。地图两边可以翻页，关卡册里能查知识点。</p><h3>先想一想</h3><p>点「小窍门」看例子、进入数学实验室，用「草稿纸」画图计算。选择答案或按键盘 A～D 或 1～4 作答，按回车继续。朗读只使用设备已安装的普通话语音。</p><h3>答错也没关系</h3><p>每题都有讲解。错题按原题复习，连续答对两次就移出错题本，另奖 5 金币。每轮复习最多 6 题。</p><h3>奖励怎么拿</h3><p>答对题目获得金币，过关收集星星，在伙伴屋解锁新伙伴。点宝箱挑战凑数和排序，四题全对另奖 8 金币。</p><h3>离线存档</h3><p>每关可单独暂停。点击右上角的磁盘图标，可切换玩家或备份。草稿纸只作临时演算。存档保存在当前浏览器，建议定期导出。请勿使用无痕窗口，也请勿同时打开多份游戏。</p><small>参考《义务教育数学课程标准（2022 年版）》与人教版常见教学内容。不同教材的顺序可能有所不同。</small></div>'+button('storage','返回存档','light block'))
@@ -2067,7 +2076,7 @@ function pageTo(i){
 function act(action,arg){
   const i=+arg;
   switch(action){
-    case 'close':closeDialog();break;
+    case 'installApp':addApp();break;case 'close':closeDialog();break;
     case 'home':home();break;
     case 'grades':gradesPanel();break;
     case 'goGrade':gradeGo(...arg.split('-'));break;
@@ -2170,13 +2179,86 @@ document.addEventListener('keydown',e=>{
   if(e.target.tagName!=='INPUT'&&/^[a-d]$/i.test(e.key))app.querySelectorAll('[data-do=answer]')['abcd'.indexOf(e.key.toLowerCase())]?.click();
   if(e.target.tagName!=='INPUT'&&/^[1-6]$/.test(e.key))app.querySelectorAll('[data-do=answer],[data-do=gem]')[+e.key-1]?.click()
 });
+// 图像下载失败也能立即开始闯关，完整题库和示意图已放在首页。
+const artFiles={"map":"./map.webp?rev=979a14ee","map2":"./map2.webp?rev=68576575","map3":"./map3.webp?rev=6cbedd53","map4":"./map4.webp?rev=359a332c","map5":"./map5.webp?rev=2008ba57","map6":"./map6.webp?rev=fa0760d0","pets":"./pets.webp?rev=f36f843c","icons":"./icons.webp?rev=680cf3f3"};
+const seenArt=new Map();
+let activeArt='';
+function prepareArt(file,slot){
+  const root=document.documentElement;
+  if(slot==='map'&&activeArt!==file){activeArt=file;root.classList.remove('full-map')}
+  function paint(){
+    if(slot==='map'&&activeArt!==file)return;
+    root.style.setProperty('--'+slot,'url("'+artFiles[file]+'")');root.classList.add('full-'+slot)
+  }
+  if(seenArt.has(file)){if(seenArt.get(file).naturalWidth)paint();return}
+  const pic=new Image();seenArt.set(file,pic);pic.onload=paint;
+  pic.onerror=()=>{seenArt.delete(file)};
+  pic.src=artFiles[file];
+}
+function paintArt(){
+  const g=plate.className.match(/world([1-6])/);
+  prepareArt('icons','icons');prepareArt('pets','pets');prepareArt('map'+(g&&g[1]!=='1'?g[1]:''),'map')
+}
+new MutationObserver(paintArt).observe(plate,{attributes:true,attributeFilter:['class']});
+window.addEventListener('online',paintArt);
+
 home();save()
 
 
-if('serviceWorker' in navigator&&isSecureContext){
-  navigator.serviceWorker.register('./worker.js',{updateViaCache:'none'}).then(()=>navigator.serviceWorker.ready)
-  .then(()=>{if(!localStorage.getItem('islandReady')){toast('离线准备完成，可添加到主屏幕');localStorage.setItem('islandReady','1')}})
-  .catch(()=>toast('未能离线保存网页，请保持联网'))
+// 离线状态以本机当前浏览器中真正存在的首页缓存为准。
+let netState='preparing',installEvent=null,installedIsland=false;
+function offlineCard(){
+ const good=netState==='ready', ua=navigator.userAgent;
+ const onHome=installedIsland||matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+ let title=good?'本机已可离线玩':netState==='preparing'?'正在保存离线题库…':'离线题库还没准备好';
+ let info='请保持联网，准备好后这里会显示绿色对勾。';
+ if(good){
+   info=onHome?'下次点桌面上的小岛图标就能继续。':
+     /MicroMessenger|QQ\//i.test(ua)?'建议用系统浏览器打开，再添加到主屏幕。换浏览器前请先导出存档。':
+     /iPhone|iPad|iPod/.test(ua)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1?'在 Safari 点「分享」→「添加到主屏幕」。联网从图标打开一次，确认这里也有绿勾。':
+     /Android/i.test(ua)?'在浏览器菜单里选「安装应用」或「添加到主屏幕」。没有此选项时，收藏网址也可以。':
+     '把网址加入书签，或使用浏览器的安装功能。下次在同一浏览器打开，断网也能答题。';
+ }else if(netState==='failed')info='请用系统浏览器打开，联网刷新一次。暂时可以正常答题。';
+ return '<div class="offlineBox'+(good?' good':'')+'"><b>'+icon(good?'check':'save',19)+title+'</b><p>'+info+'</p>'+(good&&installEvent&&!onHome?button('installApp','安装数学探险岛','main'):'')+'</div>'
 }
+function updateOffline(){
+ const el=$('offlinePanel');
+ if(el)el.innerHTML=offlineCard()
+}
+async function addApp(){
+ const promptEvent=installEvent;if(!promptEvent)return;
+ installEvent=null;
+ try{await promptEvent.prompt();await promptEvent.userChoice}catch{toast('可以从浏览器菜单添加到主屏幕')}
+ updateOffline()
+}
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvent=e;updateOffline()});
+window.addEventListener('appinstalled',()=>{installedIsland=true;installEvent=null;updateOffline()});
+if('serviceWorker' in navigator&&'caches' in window&&isSecureContext){
+ const sw=navigator.serviceWorker;
+ async function checkIsland(){
+   try{
+     const root=new URL('./',location.href).href;
+     if(!sw.controller)return;
+     const keys=(await caches.keys()).filter(k=>k.startsWith('math-island-'+root+'-'));
+     for(const k of keys){
+       if(!(await caches.match(root,{cacheName:k})))continue;
+       netState='ready';updateOffline();
+       if(navigator.onLine)sw.controller.postMessage('get-art');
+       try{if(!localStorage.getItem('islandReady')){
+         localStorage.setItem('islandReady','1');toast('本机已可离线玩，点「存档」查看使用方法')
+       }}catch{}
+       return
+     }
+   }catch{}
+ }
+ sw.addEventListener('message',e=>{if(e.data==='art-ready')paintArt();if(e.data==='core-ready')checkIsland()});
+ sw.addEventListener('controllerchange',checkIsland);
+ window.addEventListener('online',checkIsland);
+ checkIsland();
+ sw.register('./worker.js',{updateViaCache:'none'}).then(()=>sw.ready).then(checkIsland)
+   .catch(()=>{if(netState!=='ready'){netState='failed';updateOffline()}checkIsland()});
+ setTimeout(()=>{if(netState==='preparing'){netState='failed';updateOffline();checkIsland()}},43000)
+}else netState='failed';
+
 </script></body>
 </html>
