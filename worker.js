@@ -1,5 +1,5 @@
 // 单独保存题库和界面。即使有图片超时，断网仍可重开和答题。
-const base=self.registration.scope,prefix='math-island-'+base+'-',version=prefix+'b2171ba894db';
+const base=self.registration.scope,prefix='math-island-'+base+'-',version=prefix+'5275d6a1428f';
 const filePaths=["./map.webp?rev=979a14ee","./map2.webp?rev=68576575","./map3.webp?rev=6cbedd53","./map4.webp?rev=359a332c","./map5.webp?rev=2008ba57","./map6.webp?rev=fa0760d0","./pets.webp?rev=f36f843c","./icons.webp?rev=680cf3f3","./island.webmanifest","./compass-192.png","./compass-512.png"];
 const all=filePaths.map(x=>new URL(x,base).href);
 const cacheFile=async(url,cache,mode='default')=>{
